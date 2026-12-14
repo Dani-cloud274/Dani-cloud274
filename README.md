@@ -28,6 +28,15 @@ Laboratorio local de seguridad que conecta la detección de cambios en un endpoi
 
 El proyecto incluye código, diagramas, una memoria técnica y evidencias de contención, recuperación, caducidad, uso único y restauración SQL. Su alcance es un laboratorio local con un endpoint; las limitaciones se documentan junto a los resultados.
 
+## HSM-LAB · Firma digital y verificación
+
+[Repositorio](https://github.com/Dani-cloud274/HSM-LAB) · [Memoria técnica (PDF)](https://github.com/Dani-cloud274/HSM-LAB/blob/main/docs/HSM-LAB-Memoria-Tecnica.pdf)
+
+Laboratorio de criptografía aplicada. Firmé un archivo en Debian con una clave RSA
+generada en SoftHSM mediante PKCS#11. Desde Windows, automaticé con PowerShell
+la comprobación con OpenSSL: el archivo original se valida y la copia modificada
+se rechaza.
+
 ## Portfolio
 
 [Portfolio personal — código fuente](https://github.com/Dani-cloud274/portfolio-daniel-fernandez)
